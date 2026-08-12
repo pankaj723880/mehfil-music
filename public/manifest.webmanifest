@@ -1,0 +1,23 @@
+{
+  "name": "Mehfil Sangeet",
+  "short_name": "Mehfil",
+  "description": "A nostalgic late-night Indian music player.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0706",
+  "theme_color": "#0a0706",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/mehfil-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/mehfil-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

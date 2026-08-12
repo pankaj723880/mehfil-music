@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- Responsive -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <!-- Primary SEO -->
+    <title>Mehfil Sangeet — Late Night Music</title>
+
+    <meta
+      name="description"
+      content="Mehfil Sangeet — a nostalgic late-night Indian music experience."
+    />
+
+    <meta name="theme-color" content="#0a0706" />
+
+    <!-- PWA -->
+    <link
+      rel="manifest"
+      href="/manifest.webmanifest"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="icon"
+      type="image/png"
+      href="/mehfil-icon-192.png"
+    />
+
+    <link
+      rel="apple-touch-icon"
+      href="/mehfil-icon-192.png"
+    />
+
+    <!-- Fonts -->
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Space+Mono:wght@400;700&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- YouTube -->
+    <link
+      rel="preconnect"
+      href="https://www.youtube.com"
+    />
+
+    <link
+      rel="preconnect"
+      href="https://www.google.com"
+    />
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <!-- React Entry -->
+    <script
+      type="module"
+      src="/src/main.jsx"
+    ></script>
+
+    <!-- PWA Service Worker -->
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register("/sw.js")
+            .then((registration) => {
+              console.log(
+                "Mehfil service worker registered:",
+                registration.scope
+              );
+            })
+            .catch((error) => {
+              console.error(
+                "Mehfil service worker registration failed:",
+                error
+              );
+            });
+        });
+      }
+    </script>
+  </body>
+</html>
